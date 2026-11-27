@@ -1,0 +1,32 @@
+
+101	Wings of Fire	APJ Abdul Kalam	A
+102	Atomic Habits	James Clear	A
+103	The Alchemist	Paulo Coelho	I
+104	Harry Potter	JK Rowling	A
+105	The Hobbit	JRR Tolkien	A
+106	Pride and Prejudice	Jane Austen	I
+107	To Kill a Mockingbird	Harper Lee	A
+108	The Great Gatsby	F Scott Fitzgerald	A
+109	1984	George Orwell	I
+110	Animal Farm	George Orwell	A
+111	The Jungle Book	Rudyard Kipling	A
+112	Ikigai	Hector Garcia	A
+113	Think Like a Monk	Jay Shetty	I
+114	Rich Dad Poor Dad	Robert Kiyosaki	A
+115	The Psychology of Money	Morgan Housel	A
+116	Deep Work	Cal Newport	I
+117	The Power of Habit	Charles Duhigg	A
+118	India 2020	APJ Abdul Kalam	A
+119	Malgudi Days	RK Narayan	I
+120	The Guide	RK Narayan	A
+121	Gitanjali	Rabindranath Tagore	A
+122	The Discovery of India	Jawaharlal Nehru	I
+123	Sapiens	Yuval Noah Harari	A
+124	Homo Deus	Yuval Noah Harari	A
+125	The Silent Patient	Alex Michaelides	I
+126	Verity	Colleen Hoover	A
+127	Think and Grow Rich	Napoleon Hill	A
+128	The Blue Umbrella	Ruskin Bond	I
+129	One Indian Girl	Chetan Bhagat	A
+130	The White Tiger	Aravind Adiga	A
+131	HAUNTING ADELINE	HD CARLTON	A
