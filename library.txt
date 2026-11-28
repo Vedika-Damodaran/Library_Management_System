@@ -1,5 +1,5 @@
 
-101	Wings of Fire	APJ Abdul Kalam	A
+101	Wings of Fire	APJ Abdul Kalam	I
 102	Atomic Habits	James Clear	A
 103	The Alchemist	Paulo Coelho	I
 104	Harry Potter	JK Rowling	A
@@ -26,7 +26,7 @@
 125	The Silent Patient	Alex Michaelides	I
 126	Verity	Colleen Hoover	A
 127	Think and Grow Rich	Napoleon Hill	A
-128	The Blue Umbrella	Ruskin Bond	I
+128	The Blue Umbrella	Ruskin Bond	A
 129	One Indian Girl	Chetan Bhagat	A
 130	The White Tiger	Aravind Adiga	A
-131	HAUNTING ADELINE	HD CARLTON	A
+131	Haunting Adeline	HD Carlton	A

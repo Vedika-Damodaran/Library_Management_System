@@ -117,11 +117,22 @@ void display_books()
         return;
     }
 
-    printf("\n\nBOOK ID\tBOOK NAME\tAUTHOR NAME\tSTATUS\n");
+    printf("\n");
+    printf("%-8s %-30s %-25s %-12s\n","BOOK ID", "BOOK NAME", "AUTHOR NAME", "STATUS");
+    printf("\n");
 
     while(fgets(info, sizeof(info), librec) != NULL)
     {
-        printf("%s", info);
+        if(sscanf(info, "%d\t%99[^\t]\t%99[^\t]\t %c",
+                  &book.bid, book.bname,
+                  book.bauthor, &book.bstatus) == 4)
+        {
+            printf("%-8d %-30.30s %-25.25s %-12s\n",
+                   book.bid,
+                   book.bname,
+                   book.bauthor,
+                   book.bstatus == 'A' ? "Available" : "Issued");
+        }
     }
 
     fclose(librec);
